@@ -29,3 +29,6 @@ No olvides escribir "192.168.10.10 dev.template" en tu /etc/hosts
 ```
 
 y como dice el mensaje no debe olvidar agregar "192.168.10.10 dev.template" en /etc/hosts, de lo contrario el navegador no encontrará el virtual host.
+
+
+Escribir dev.template en en navegador y disfrutar  !
