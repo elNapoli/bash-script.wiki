@@ -38,3 +38,8 @@ comprobamos que este correctamente instalado verificando la version:
 homestead@vagrant:~$ vagrant --version
 Vagrant 1.8.5
 ```
+Una vez instalado Virtualbox y vagrant, se debe añadir el box de laravel/homestead a la instalación de Vagrant con el siguiente comando:
+
+```bash
+homestead@vagrant:~$ vagrant box add laravel/homestead
+```
