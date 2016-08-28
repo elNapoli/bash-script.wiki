@@ -26,4 +26,15 @@ Una vez instalado, podrán encontrarlo bajo Accesorios > Virtualbox.
 # Vagrant
 Primero debemos ir a la [página oficial de descargas](https://www.vagrantup.com/downloads.html), obtener el instalador según nuestro sistema operativo.
 
-Una vez descargado el .dev, abrimos un terminal y nos situamos en la carpeta en donde realizamos la descarga 
+Una vez descargado el .deb, abrimos un terminal y nos situamos en la carpeta en donde realizamos la descarga, luego instalamos el package con el siguiente comando:
+
+```bash
+homestead@vagrant:~$ sudo dpkg -i vagrant_1.*.deb
+```
+
+comprobamos que este correctamente instalado verificando la version:
+
+```bash
+homestead@vagrant:~$ vagrant --version
+Vagrant 1.8.5
+```
