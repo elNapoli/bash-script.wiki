@@ -1,7 +1,7 @@
 ### Primeros pasos
 
 * **[Introducción](introduccion)**
-* **[Instalación && Configuración](dev-environment)**
+* **[Instalación && Configuración](introduccion-configuracion)**
   * [Ticketing system](dev-environment#ticketing-system)
   * [Development technologies](dev-environment#development-technologies)
   * [Supported Browsers](dev-environment#supported-browsers)
