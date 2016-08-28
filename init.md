@@ -13,3 +13,4 @@ You have your ssh key(Y/N)?: Y
 1. **Homestead folder name(ENTER default):** Corresponde al nombre de la carpeta en donde se alojará la configuración de nuestra máquina virtual Homestead, por defecto se crea en tu carpeta personal y con el nombre **Homestead**
 1. **IP virtualBox(ENTER default):** Corresponde a la ip que tendrá nuestra máquina virtual Homestead, la IP que tiene por defecto es :**192..168.10.10**
 **Name Virtual hosts(ENTER default):** Corresponde al nombre del virtual Host, el valor por defecto es **dev.template**. En caso de que se necesiten mas de 1 servidor, se recomienda configurar  los virtualHost una vez finalizada la instalación
+1. **You have your ssh key(Y/N)?:** En caso de tener configurada sus claves ssh colocar "Y", pero si no sabe si lo tiene configurado es mejor que coloque "N" para evitar posibles errores si es que no pilla sus claves ssh.
