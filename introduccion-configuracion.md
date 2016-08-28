@@ -22,3 +22,8 @@ homestead@vagrant:~$ sudo apt-get install virtualbox-qt
 ```
 
 Una vez instalado, podrán encontrarlo bajo Accesorios > Virtualbox.
+
+# Vagrant
+Primero debemos ir a la [página oficial de descargas](https://www.vagrantup.com/downloads.html), obtener el instalador según nuestro sistema operativo.
+
+Una vez descargado el .dev, abrimos un terminal y nos situamos en la carpeta en donde realizamos la descarga 
